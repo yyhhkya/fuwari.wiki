@@ -1,1 +1,1 @@
-Welcome to the fuwari wiki!
+欢迎使用`二开版fuwari`！
